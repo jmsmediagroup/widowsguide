@@ -6,3 +6,5 @@
 /netlify/*   /404.html   404!
 /netlify.toml   /404.html   404!
 /index.html   /   301!
+/books/the-first-30-days/how-many-death-certificates-do-i-need/   /how-many-death-certificates/   301!
+/books/the-first-30-days/how-many-death-certificates-do-i-need   /how-many-death-certificates/   301!
