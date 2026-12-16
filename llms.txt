@@ -8,6 +8,7 @@
 - [Every question in the books](https://widowsguide.org/questions/): all 96 chapter questions
 - [Words you will hear](https://widowsguide.org/words/): glossary of benefit, estate, tax and housing terms
 - [Widow, widower, widowed](https://widowsguide.org/widow-or-widower/): what each word means, and why agencies say surviving spouse
+- [Is a widow Ms. or Mrs.?](https://widowsguide.org/widow-ms-or-mrs/): either; what each title means, and how to address a widow
 - [How to tell Social Security someone has died](https://widowsguide.org/telling-social-security/): who reports it, what to have ready, and the payment for the month of death
 - [Who to notify when your husband dies](https://widowsguide.org/who-to-notify-when-someone-dies/): six calls for the first week, ten for the first month, what can wait, and a letter for many of them
 - [Social Security widow’s benefits](https://widowsguide.org/widow-social-security/): when she can start, how much (71.5% to 100%), how long it lasts, working, remarriage and how to apply
@@ -22,7 +23,7 @@
 - [VA and military benefits for widows](https://widowsguide.org/military-survivor-benefits/): the Survivor Benefit Plan through DFAS, VA DIC, the Survivors Pension, CHAMPVA, burial, and what remarriage changes
 - [The Social Security death benefit](https://widowsguide.org/social-security-death-benefit/): the one-time $255 payment, who can get it, the two-year deadline, and other money paid at a death
 - [Letters to send after your husband dies](https://widowsguide.org/letters/): free fill-in templates, each with what to enclose and what the answer means
-  - [How to report a death to the credit bureaus, with a free letter](https://widowsguide.org/letters/credit-bureaus/): How to report a death to Equifax, Experian and TransUnion and have his file marked deceased, how to get his credit report, and a free letter.
+  - [How to report a death to the credit bureaus, with a free letter](https://widowsguide.org/letters/credit-bureaus/): How to report a death to Equifax, Experian and TransUnion: what each asks for, which takes it online, how to get his credit report, and a free letter.
   - [Letter to tell a credit card company or lender that your husband has died](https://widowsguide.org/letters/creditors/): A free letter to tell a credit card company or lender your husband has died, ask what is owed and how the account was held, and get answers in writing.
   - [Letter to tell a bank that your husband has died](https://widowsguide.org/letters/bank/): A free letter to tell a bank your husband has died and ask how each account is owned and what the bank needs from you. What the answers mean.
   - [Letter to a life insurance company after your husband dies](https://widowsguide.org/letters/life-insurance/): A free letter to tell a life insurer your husband has died and ask for the claim forms, the ways it can pay, and confirmation in writing.
@@ -35,6 +36,7 @@
   - [Letter to a mortgage servicer after your husband dies](https://widowsguide.org/letters/mortgage/): A free letter to tell the mortgage servicer your husband has died and ask to be confirmed as a successor in interest, which gives you a borrower’s protections.
   - [Letter to the firm that holds his IRA or 401(k)](https://widowsguide.org/letters/retirement-accounts/): A free letter to tell the firm that holds your husband’s IRA or 401(k) he has died, and ask in writing who the named beneficiary is and what your options are.
   - [Letter to creditors when his estate can’t pay all his debts](https://widowsguide.org/letters/insolvent-estate/): A free letter for the executor when his estate may not cover all his debts: tell each creditor, ask for its claim in writing, and promise nothing.
+  - [How to notify Medicare of a death, with a letter for his Medicare plan](https://widowsguide.org/letters/medicare/): How to report a death to Medicare through Social Security, what happens to his Medicare Advantage, drug or Medigap plan, and a free letter for the plan.
   - [Death notification letter for any company or organization](https://widowsguide.org/letters/death-notification/): A free death notification letter for any company, club or organization without a letter of its own: tell them he died and ask what happens to his account.
 - [What widows and families search for when a husband dies](https://widowsguide.org/what-widows-search/): 5,819 Google autocomplete searches from 30 October 2026, grouped by topic, with a free CSV (CC BY 4.0)
 - [What to say to a widow](https://widowsguide.org/what-to-say/): what helps, what lands badly, and the offers that get used
